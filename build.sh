@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# caelestia/build.sh - build and install the Caelestia shell and CLI on FreeBSD.
+# build.sh - build and install the Caelestia shell and CLI on FreeBSD.
 #
 # Caelestia (https://github.com/caelestia-dots) targets Linux. Nothing in
 # FreeBSD ports packages it, and its native plugin depends on a few Linux-only
