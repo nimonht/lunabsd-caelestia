@@ -1,9 +1,9 @@
 # lunabsd-caelestia
 
 Builds the [Caelestia](https://github.com/caelestia-dots) shell and CLI from
-source on FreeBSD, for LunaBSD's Hyprland desktop. Caelestia targets Linux
-Linux; nothing in FreeBSD ports packages it, and a few of its pieces need
-Linux. `build.sh` builds everything and bridges the gaps (see its header):
+source on FreeBSD, for LunaBSD's Hyprland desktop. Caelestia targets Linux;
+nothing in FreeBSD ports packages it, and a few of its pieces need Linux.
+`build.sh` builds everything and bridges the gaps (see its header):
 `libsensors-shim/` gives the lm-sensors API from FreeBSD's sysctls.
 
 It is the `caelestia/` of the LunaBSD tree (put together by
